@@ -1,0 +1,53 @@
+name: Validate places data
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-places:
+    name: 데이터 및 이미지 검사
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: places.json 및 이미지 검증
+        run: |
+          python3 - <<'EOF'
+          import json
+          import os
+          import urllib.request
+
+          with open("data/places.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          regions = set(data.get("regions", []))
+          places = data.get("places", [])
+          assert len(regions) > 0, "regions가 비어 있습니다."
+          assert len(places) > 0, "places가 비어 있습니다."
+
+          for i, p in enumerate(places, 1):
+              for key in ("region", "name", "desc", "kind"):
+                  val = p.get(key)
+                  assert isinstance(val, str) and val.strip(), f"{i}번째 장소의 {key}가 비어 있습니다."
+              assert p["region"] in regions, f"{p['name']}의 region({p['region']})이 regions에 없습니다."
+              assert len(p["desc"]) <= 30, f"{p['name']}의 desc가 30자를 초과했습니다 ({len(p['desc'])}자)."
+              assert isinstance(p.get("indoor"), bool), f"{p['name']}의 indoor가 true/false가 아닙니다."
+
+              img = p.get("image", "")
+              assert isinstance(img, str) and img.strip(), f"{p['name']}의 image가 비어 있습니다."
+              if img.startswith(("http://", "https://")):
+                  req = urllib.request.Request(img, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(req, timeout=10) as resp:
+                      assert 200 <= resp.status < 400, f"{p['name']} 이미지 응답 오류: {resp.status}"
+              else:
+                  assert os.path.isfile(img) and os.path.getsize(img) > 0, f"{p['name']} 로컬 이미지 파일이 없습니다: {img}"
+
+          print(f"검증 통과: {len(regions)}개 지역, {len(places)}개 장소 모두 정상")
+          EOF
