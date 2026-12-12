@@ -13,7 +13,8 @@
       "desc": "조선 왕조의 법궁, 경회루가 아름다운 대표 궁궐",
       "kind": "궁궐",
       "source": "https://www.visitseoul.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-01.svg"
     },
     {
       "region": "서울",
@@ -21,7 +22,8 @@
       "desc": "조선 시대 한옥 골목이 고스란히 남은 도심 마을",
       "kind": "마을",
       "source": "https://www.visitseoul.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-02.svg"
     },
     {
       "region": "서울",
@@ -29,7 +31,8 @@
       "desc": "서울 시내를 360도 파노라마로 보는 대표 명소",
       "kind": "전망대",
       "source": "https://www.visitseoul.net",
-      "indoor": true
+      "indoor": true,
+      "image": "images/place-03.svg"
     },
     {
       "region": "서울",
@@ -37,7 +40,8 @@
       "desc": "빌딩 숲 사이 물길을 따라 걷기 좋은 도심 휴식처",
       "kind": "산책로",
       "source": "https://www.visitseoul.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-04.svg"
     },
     {
       "region": "서울",
@@ -45,7 +49,8 @@
       "desc": "구석기부터 조선까지 우리 문화유산을 담은 박물관",
       "kind": "박물관",
       "source": "https://www.visitseoul.net",
-      "indoor": true
+      "indoor": true,
+      "image": "images/place-05.svg"
     },
     {
       "region": "부산",
@@ -53,7 +58,8 @@
       "desc": "넓은 백사장과 도심 스카이라인이 어우러진 해변",
       "kind": "바다",
       "source": "https://www.visitbusan.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-06.svg"
     },
     {
       "region": "부산",
@@ -61,7 +67,8 @@
       "desc": "광안대교 야경과 해변 카페 거리가 매력적인 바다",
       "kind": "바다",
       "source": "https://www.visitbusan.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-07.svg"
     },
     {
       "region": "부산",
@@ -69,7 +76,8 @@
       "desc": "파스텔톤 계단식 집과 벽화가 어우러진 예술 마을",
       "kind": "마을",
       "source": "https://www.visitbusan.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-08.svg"
     },
     {
       "region": "부산",
@@ -77,7 +85,8 @@
       "desc": "해송 숲과 기암절벽, 탁 트인 남해가 만나는 절경",
       "kind": "자연",
       "source": "https://www.visitbusan.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-09.svg"
     },
     {
       "region": "부산",
@@ -85,7 +94,8 @@
       "desc": "푸른 동해 바다가 내려다보이는 해안 절벽 사찰",
       "kind": "사찰",
       "source": "https://www.visitbusan.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-10.svg"
     },
     {
       "region": "강릉",
@@ -93,7 +103,8 @@
       "desc": "경포호와 소나무 숲이 어우러진 관동팔경의 누각",
       "kind": "누각",
       "source": "https://korean.visitkorea.or.kr",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-11.svg"
     },
     {
       "region": "강릉",
@@ -101,7 +112,8 @@
       "desc": "바다를 보며 커피를 즐길 수 있는 강릉 커피거리",
       "kind": "바다",
       "source": "https://korean.visitkorea.or.kr",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-12.svg"
     },
     {
       "region": "강릉",
@@ -109,7 +121,8 @@
       "desc": "율곡 이이와 신사임당의 숨결이 깃든 전통 한옥",
       "kind": "유적지",
       "source": "https://korean.visitkorea.or.kr",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-13.svg"
     },
     {
       "region": "강릉",
@@ -117,7 +130,8 @@
       "desc": "바다와 가장 가까운 기차역이 있는 일출 명소",
       "kind": "바다",
       "source": "https://korean.visitkorea.or.kr",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-14.svg"
     },
     {
       "region": "강릉",
@@ -125,7 +139,8 @@
       "desc": "자연과 빛이 어우러진 몰입형 미디어아트 전시관",
       "kind": "전시관",
       "source": "https://www.gn.go.kr",
-      "indoor": true
+      "indoor": true,
+      "image": "images/place-15.svg"
     },
     {
       "region": "경주",
@@ -133,7 +148,8 @@
       "desc": "다보탑과 석가탑이 있는 유네스코 세계유산 사찰",
       "kind": "사찰",
       "source": "https://www.gyeongju.go.kr/tour",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-16.svg"
     },
     {
       "region": "경주",
@@ -141,7 +157,8 @@
       "desc": "토함산 중턱의 고결한 본존불이 모셔진 석굴 사원",
       "kind": "유적지",
       "source": "https://www.gyeongju.go.kr/tour",
-      "indoor": true
+      "indoor": true,
+      "image": "images/place-17.svg"
     },
     {
       "region": "경주",
@@ -149,7 +166,8 @@
       "desc": "신라 시대에 세워진 동양에서 가장 오래된 천문대",
       "kind": "유적지",
       "source": "https://www.gyeongju.go.kr/tour",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-18.svg"
     },
     {
       "region": "경주",
@@ -157,7 +175,8 @@
       "desc": "연못에 비치는 야경이 환상적인 신라 왕궁 별궁터",
       "kind": "유적지",
       "source": "https://www.gyeongju.go.kr/tour",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-19.svg"
     },
     {
       "region": "경주",
@@ -165,7 +184,8 @@
       "desc": "한옥과 감성 카페가 어우러진 경주의 활기찬 거리",
       "kind": "거리",
       "source": "https://www.gyeongju.go.kr/tour",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-20.svg"
     },
     {
       "region": "제주",
@@ -173,7 +193,8 @@
       "desc": "바다 위로 솟은 분화구에서 보는 해돋이 명소",
       "kind": "자연",
       "source": "https://www.visitjeju.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-21.svg"
     },
     {
       "region": "제주",
@@ -181,7 +202,8 @@
       "desc": "남한에서 가장 높은 산, 사계절 등산 명소",
       "kind": "산",
       "source": "https://www.visitjeju.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-22.svg"
     },
     {
       "region": "제주",
@@ -189,7 +211,8 @@
       "desc": "에메랄드빛 바다 너머 비양도가 보이는 해변",
       "kind": "바다",
       "source": "https://www.visitjeju.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-23.svg"
     },
     {
       "region": "제주",
@@ -197,7 +220,8 @@
       "desc": "용암이 흘러 만든 세계자연유산 용암동굴",
       "kind": "동굴",
       "source": "https://www.visitjeju.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-24.svg"
     },
     {
       "region": "제주",
@@ -205,7 +229,8 @@
       "desc": "서귀포 숲길 끝에 쏟아지는 시원한 폭포",
       "kind": "폭포",
       "source": "https://www.visitjeju.net",
-      "indoor": false
+      "indoor": false,
+      "image": "images/place-25.svg"
     }
   ]
 }
