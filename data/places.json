@@ -1,0 +1,110 @@
+{
+  "regions": ["서울", "부산", "강릉", "제주"],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "조선 왕조의 법궁, 경회루가 아름다운 대표 궁궐",
+      "kind": "궁궐",
+      "source": "https://www.visitseoul.net"
+    },
+    {
+      "region": "서울",
+      "name": "북촌한옥마을",
+      "desc": "조선 시대 한옥 골목이 고스란히 남은 도심 마을",
+      "kind": "마을",
+      "source": "https://www.visitseoul.net"
+    },
+    {
+      "region": "서울",
+      "name": "남산서울타워",
+      "desc": "서울 시내를 360도 파노라마로 보는 대표 명소",
+      "kind": "전망대",
+      "source": "https://www.visitseoul.net"
+    },
+    {
+      "region": "서울",
+      "name": "청계천",
+      "desc": "빌딩 숲 사이 물길을 따라 걷기 좋은 도심 휴식처",
+      "kind": "산책로",
+      "source": "https://www.visitseoul.net"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "구석기부터 조선까지 우리 문화유산을 담은 박물관",
+      "kind": "박물관",
+      "source": "https://www.visitseoul.net"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "넓은 백사장과 도심 스카이라인이 어우러진 해변",
+      "kind": "바다",
+      "source": "https://www.visitbusan.net"
+    },
+    {
+      "region": "부산",
+      "name": "광안리해수욕장",
+      "desc": "광안대교 야경과 해변 카페 거리가 매력적인 바다",
+      "kind": "바다",
+      "source": "https://www.visitbusan.net"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "파스텔톤 계단식 집과 벽화가 어우러진 예술 마을",
+      "kind": "마을",
+      "source": "https://www.visitbusan.net"
+    },
+    {
+      "region": "부산",
+      "name": "태종대유원지",
+      "desc": "해송 숲과 기암절벽, 탁 트인 남해가 만나는 절경",
+      "kind": "자연",
+      "source": "https://www.visitbusan.net"
+    },
+    {
+      "region": "부산",
+      "name": "해동용궁사",
+      "desc": "푸른 동해 바다가 내려다보이는 해안 절벽 사찰",
+      "kind": "사찰",
+      "source": "https://www.visitbusan.net"
+    },
+    {
+      "region": "강릉",
+      "name": "경포대",
+      "desc": "경포호와 소나무 숲이 어우러진 관동팔경의 누각",
+      "kind": "누각",
+      "source": "https://korean.visitkorea.or.kr"
+    },
+    {
+      "region": "강릉",
+      "name": "안목해변",
+      "desc": "바다를 보며 커피를 즐길 수 있는 강릉 커피거리",
+      "kind": "바다",
+      "source": "https://korean.visitkorea.or.kr"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "율곡 이이와 신사임당의 숨결이 깃든 전통 한옥",
+      "kind": "유적지",
+      "source": "https://korean.visitkorea.or.kr"
+    },
+    {
+      "region": "강릉",
+      "name": "정동진",
+      "desc": "바다와 가장 가까운 기차역이 있는 일출 명소",
+      "kind": "바다",
+      "source": "https://korean.visitkorea.or.kr"
+    },
+    {
+      "region": "강릉",
+      "name": "아르떼뮤지엄 강릉",
+      "desc": "자연과 빛이 어우러진 몰입형 미디어아트 전시관",
+      "kind": "전시관",
+      "source": "https://www.gn.go.kr"
+    }
+  ]
+}
