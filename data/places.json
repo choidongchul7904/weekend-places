@@ -140,6 +140,41 @@
       "desc": "한옥과 감성 카페가 어우러진 경주의 활기찬 거리",
       "kind": "거리",
       "source": "https://www.gyeongju.go.kr/tour"
+    },
+    {
+      "region": "제주",
+      "name": "성산일출봉",
+      "desc": "바다 위로 솟은 분화구에서 보는 해돋이 명소",
+      "kind": "자연",
+      "source": "https://www.visitjeju.net"
+    },
+    {
+      "region": "제주",
+      "name": "한라산국립공원",
+      "desc": "남한에서 가장 높은 산, 사계절 등산 명소",
+      "kind": "산",
+      "source": "https://www.visitjeju.net"
+    },
+    {
+      "region": "제주",
+      "name": "협재해수욕장",
+      "desc": "에메랄드빛 바다 너머 비양도가 보이는 해변",
+      "kind": "바다",
+      "source": "https://www.visitjeju.net"
+    },
+    {
+      "region": "제주",
+      "name": "만장굴",
+      "desc": "용암이 흘러 만든 세계자연유산 용암동굴",
+      "kind": "동굴",
+      "source": "https://www.visitjeju.net"
+    },
+    {
+      "region": "제주",
+      "name": "천지연폭포",
+      "desc": "서귀포 숲길 끝에 쏟아지는 시원한 폭포",
+      "kind": "폭포",
+      "source": "https://www.visitjeju.net"
     }
   ]
 }
