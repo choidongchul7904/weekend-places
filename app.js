@@ -1,10 +1,20 @@
 let allData = { regions: [], places: [] };
 let currentRegion = '';
+let indoorOnly = false;
 
 const tabsEl = document.getElementById('region-tabs');
 const gridEl = document.getElementById('places-grid');
+const indoorBtn = document.getElementById('indoor-toggle');
 
 async function init() {
+  if (indoorBtn) {
+    indoorBtn.addEventListener('click', () => {
+      indoorOnly = !indoorOnly;
+      indoorBtn.classList.toggle('active', indoorOnly);
+      indoorBtn.setAttribute('aria-pressed', String(indoorOnly));
+      renderPlaces();
+    });
+  }
   try {
     const res = await fetch('data/places.json');
     if (!res.ok) throw new Error('데이터를 불러오지 못했습니다.');
@@ -34,14 +44,21 @@ function renderTabs() {
 }
 
 function renderPlaces() {
-  const filtered = allData.places.filter((p) => p.region === currentRegion);
+  const filtered = allData.places.filter((p) => {
+    if (p.region !== currentRegion) return false;
+    if (indoorOnly && !p.indoor) return false;
+    return true;
+  });
   gridEl.innerHTML = '';
 
   if (filtered.length === 0) {
+    const emptyMsg = indoorOnly
+      ? `${currentRegion}에 실내 장소가 아직 없어요`
+      : `${currentRegion} 장소가 아직 비어 있어요`;
     gridEl.innerHTML = `
       <div class="empty-state">
-        <strong>${currentRegion} 장소가 아직 비어 있어요</strong>
-        <span>곧 추천 여행지가 채워질 예정입니다.</span>
+        <strong>${escapeHtml(emptyMsg)}</strong>
+        <span>${indoorOnly ? '실내만 필터를 끄면 전체 장소를 볼 수 있어요.' : '곧 추천 여행지가 채워질 예정입니다.'}</span>
       </div>
     `;
     return;
@@ -53,7 +70,10 @@ function renderPlaces() {
     card.innerHTML = `
       <div class="card-top">
         <h2 class="place-name">${escapeHtml(place.name)}</h2>
-        <span class="kind-badge">${escapeHtml(place.kind)}</span>
+        <div class="badges">
+          ${place.indoor ? '<span class="indoor-badge">실내</span>' : ''}
+          <span class="kind-badge">${escapeHtml(place.kind)}</span>
+        </div>
       </div>
       <p class="place-desc">${escapeHtml(place.desc)}</p>
       ${place.source ? `<a class="place-source" href="${escapeAttr(place.source)}" target="_blank" rel="noopener noreferrer">출처 보기 ↗</a>` : ''}

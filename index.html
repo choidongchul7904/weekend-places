@@ -15,7 +15,10 @@
   </header>
 
   <main class="container">
-    <nav class="region-tabs" id="region-tabs" aria-label="지역 선택"></nav>
+    <div class="toolbar">
+      <nav class="region-tabs" id="region-tabs" aria-label="지역 선택"></nav>
+      <button type="button" class="filter-btn" id="indoor-toggle" aria-pressed="false">☔ 실내만</button>
+    </div>
     <section class="places-grid" id="places-grid" aria-live="polite"></section>
   </main>
 
