@@ -68,15 +68,18 @@ function renderPlaces() {
     const card = document.createElement('article');
     card.className = 'place-card';
     card.innerHTML = `
-      <div class="card-top">
-        <h2 class="place-name">${escapeHtml(place.name)}</h2>
-        <div class="badges">
-          ${place.indoor ? '<span class="indoor-badge">실내</span>' : ''}
-          <span class="kind-badge">${escapeHtml(place.kind)}</span>
+      ${place.image ? `<img class="place-img" src="${escapeAttr(place.image)}" alt="${escapeAttr(place.name)}" loading="lazy">` : ''}
+      <div class="card-body">
+        <div class="card-top">
+          <h2 class="place-name">${escapeHtml(place.name)}</h2>
+          <div class="badges">
+            ${place.indoor ? '<span class="indoor-badge">실내</span>' : ''}
+            <span class="kind-badge">${escapeHtml(place.kind)}</span>
+          </div>
         </div>
+        <p class="place-desc">${escapeHtml(place.desc)}</p>
+        ${place.source ? `<a class="place-source" href="${escapeAttr(place.source)}" target="_blank" rel="noopener noreferrer">출처 보기 ↗</a>` : ''}
       </div>
-      <p class="place-desc">${escapeHtml(place.desc)}</p>
-      ${place.source ? `<a class="place-source" href="${escapeAttr(place.source)}" target="_blank" rel="noopener noreferrer">출처 보기 ↗</a>` : ''}
     `;
     gridEl.appendChild(card);
   });
